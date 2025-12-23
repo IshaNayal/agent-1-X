@@ -1,0 +1,6 @@
+tweepy>=4.12.0
+python-dotenv>=0.21.0
+langchain>=0.1.0
+openai>=1.0.0
+flask>=2.3.0
+requests>=2.31.0
